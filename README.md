@@ -5,7 +5,7 @@ A web-based Hospital Patient Admission Management System developed using React a
 ## Live Application
 
 - **Frontend:** https://patient-admission-management-gamma.vercel.app
-- **Backend API:** https://patient-admission-management-bktu.onrender.com/api/health
+- **Backend API:** https://patient-admission-management-bktu.onrender.com/api/patients
 - **API Documentation:** https://patient-admission-management-bktu.onrender.com/docs
 
 > Note: Frontend and backend deployment are available, but production API connectivity is pending CORS verification.
